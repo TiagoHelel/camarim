@@ -9,9 +9,9 @@ Este repositório guarda só os programas prontos e o aviso de versão nova, que
 
 As versões são assinadas. O Kurogo só instala uma atualização se a assinatura e o arquivo conferirem.
 
-## Baixar a versão 1.0.0-beta.13
+## Baixar a versão 1.0.0-beta.14
 
-- [Windows](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.13/Kurogo-windows.zip)
-- [Mac](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.13/Kurogo-mac-arm64.tar.gz)
+- [Windows](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.14/Kurogo-windows.zip)
+- [Mac](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.14/Kurogo-mac-arm64.tar.gz)
 
-O Camarim agora se chama Kurogo, com visual novo e em 18 línguas. Seus perfis, logins e a chave da compra continuam valendo. Para trocar a língua, vá em Ajustes > Idioma.
+Cada perfil agora tem um ícone, com 20 desenhos e 20 cores para escolher. Clique no ícone dele na lista para trocar. Para mudar vários de uma vez, marque os perfis e use Mudar o ícone.
