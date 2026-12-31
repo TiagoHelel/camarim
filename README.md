@@ -8,3 +8,10 @@ Este repositório guarda só os programas prontos e o aviso de versão nova, que
 - **Mac:** chip Apple, do M1 em diante
 
 As versões são assinadas. O Camarim só instala uma atualização se a assinatura e o arquivo conferirem.
+
+## Baixar a versão 1.0.0-beta.10
+
+- [Windows](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.10/Camarim-windows.zip)
+- [Mac](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.10/Camarim-mac-arm64.tar.gz)
+
+Tela nova de perfil com resumo, proxy HTTPS e SSH, nome do perfil nas janelas e atualização automática.
