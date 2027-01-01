@@ -9,9 +9,9 @@ Este repositório guarda só os programas prontos e o aviso de versão nova, que
 
 As versões são assinadas. O Kurogo só instala uma atualização se a assinatura e o arquivo conferirem.
 
-## Baixar a versão 1.0.0-beta.14
+## Baixar a versão 1.0.0-beta.15
 
-- [Windows](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.14/Kurogo-windows.zip)
-- [Mac](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.14/Kurogo-mac-arm64.tar.gz)
+- [Windows](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.15/Kurogo-windows.zip)
+- [Mac](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.15/Kurogo-mac-arm64.tar.gz)
 
-Cada perfil agora tem um ícone, com 20 desenhos e 20 cores para escolher. Clique no ícone dele na lista para trocar. Para mudar vários de uma vez, marque os perfis e use Mudar o ícone.
+No Mac, o Kurogo agora abre numa janela própria, sem precisar do Chrome. No Windows nada muda.
