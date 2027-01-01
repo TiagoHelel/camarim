@@ -9,9 +9,9 @@ Este repositório guarda só os programas prontos e o aviso de versão nova, que
 
 As versões são assinadas. O Kurogo só instala uma atualização se a assinatura e o arquivo conferirem.
 
-## Baixar a versão 1.0.0-beta.15
+## Baixar a versão 1.0.0-beta.16
 
-- [Windows](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.15/Kurogo-windows.zip)
-- [Mac](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.15/Kurogo-mac-arm64.tar.gz)
+- [Windows](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.16/Kurogo-windows.zip)
+- [Mac](https://github.com/TiagoHelel/camarim/raw/v1.0.0-beta.16/Kurogo-mac-arm64.tar.gz)
 
-No Mac, o Kurogo agora abre numa janela própria, sem precisar do Chrome. No Windows nada muda.
+No Windows, a janela do Kurogo não oferece mais salvar a senha nem traduzir a página. Vale a partir da próxima vez que você abrir o programa.
